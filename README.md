@@ -21,8 +21,13 @@ Any request to use, copy, or otherwise interact with the source code must be mad
 Unless you have received **explicit, written permission** from the copyright holder, you are **NOT allowed to**:
 
 - Copy, modify, merge, publish, distribute, sublicense, or sell Music-it, in whole or in part.
-- Use Music-it or any derivative works for commercial, educational, or personal projects.
 - Incorporate Music-it into any other software, product, or service.
+
+## User Responsibility
+
+By downloading, installing, or playing Music-it, you acknowledge that you are **responsible for any content** you create, post, use, or publish using the software.
+The use of copyrighted content in Music-it is the sole responsibility of the user.
+The copyright holder **is not responsible** for user-generated content.
 
 ---
 
